@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Avlixor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    main {
+      padding-top: 100px;
+    }
+
+    .service-detail-card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 40px;
+      border-radius: 15px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin-bottom: 30px;
+      transition: var(--transition);
+    }
+
+    .service-detail-card:hover {
+      transform: translateY(-5px);
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--accent-start);
+    }
+
+    .service-detail-card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: white;
+    }
+
+    .service-detail-card p {
+      color: var(--text-secondary);
+      margin-bottom: 15px;
+      line-height: 1.7;
+    }
+
+    .service-list {
+      list-style-type: none;
+      padding-left: 0;
+      margin-top: 10px;
+    }
+
+    .service-list li {
+      margin-bottom: 8px;
+      position: relative;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    .service-list li::before {
+      content: '•';
+      color: var(--accent-start);
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+
+    .intro-text {
+      text-align: center;
+      max-width: 800px;
+      margin: 0 auto 60px;
+      font-size: 1.2rem;
+      line-height: 1.8;
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">
+        <img src="logo.jpeg?v=12" alt="MONARKH Logo">
+      </a>
+      <button class="hamburger" aria-label="Toggle Menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+    <nav class="nav-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="services.html">What we do</a></li>
+      </ul>
+    </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">What We Do</h1>
+        <p class="intro-text fade-in">
+          Avlixor helps brands work with the right influencers and manage everything that comes with it. Whether you
+          want one quick shoutout or a full campaign with multiple creators, we handle the entire process from start to
+          finish. we’ve got your back.
+        </p>
+
+        <h2 class="section-title" style="font-size: 2rem; margin-bottom: 40px; margin-top: 20px;">Our Services</h2>
+
+        <div class="services-list-container fade-in">
+          <!-- 1. Influencer Marketing -->
+          <div class="service-detail-card">
+            <h3>Influencer Marketing</h3>
+            <p>We plan and execute complete influencer campaigns. This includes selecting the right creators, handling
+              communication, finalising deliverables, and making sure everything goes live on time. Brands don't have to
+              deal with multiple creators or confusing messages — we manage it all in one place.</p>
+          </div>
+
+          <!-- 2. Influencer Outreach -->
+          <div class="service-detail-card">
+            <h3>Influencer Outreach</h3>
+            <p>If you already know what type of influencers you want, we take care of the entire outreach process. We
+              contact creators, negotiate pricing, share your brief, and lock in deals faster.</p>
+            <p><strong>What brands get:</strong></p>
+            <ul class="service-list">
+              <li>Transparent pricing</li>
+              <li>Reliable influencers</li>
+              <li>Faster confirmations</li>
+              <li>No wasted time scrolling Instagram for creators</li>
+            </ul>
+          </div>
+
+          <!-- 3. One-Time Collaborations -->
+          <div class="service-detail-card">
+            <h3>One-Time Collaborations</h3>
+            <p>Perfect for brands that want quick results without long-term commitments. You get a single dedicated
+              post/reel/video from a creator that fits your product.</p>
+            <p><strong>Common uses:</strong></p>
+            <ul class="service-list">
+              <li>App launch</li>
+              <li>Tool promotion</li>
+              <li>Festive offers</li>
+              <li>New feature announcements</li>
+            </ul>
+          </div>
+
+          <!-- 4. Influencer Partnerships -->
+          <div class="service-detail-card">
+            <h3>Influencer Partnerships</h3>
+            <p>Some brands want consistency, not one-offs. We help build long-term creator relationships where
+              influencers post regularly and create stronger trust with the audience.</p>
+            <p><strong>Why this works:</strong> People trust repeated visibility more than a single post.</p>
+          </div>
+
+          <!-- 5. Campaign Management -->
+          <div class="service-detail-card">
+            <h3>Campaign Management</h3>
+            <p>Running influencer campaigns can get messy — too many chats, deadlines, revisions, and follow-ups. We
+              manage all of it so brands don’t have to.</p>
+            <p><strong>We handle:</strong></p>
+            <ul class="service-list">
+              <li>Briefing creators</li>
+              <li>Approvals & revisions</li>
+              <li>Scheduling posts</li>
+              <li>Making sure deadlines are met</li>
+              <li>Tracking content after it goes live</li>
+            </ul>
+          </div>
+
+          <!-- 6. UGC Content -->
+          <div class="service-detail-card">
+            <h3>UGC Content (User-Generated Content)</h3>
+            <p>Creators record natural, simple, real-looking videos that brands can use for ads, websites, landing
+              pages, and social media.</p>
+            <p><strong>Why brands love UGC:</strong></p>
+            <ul class="service-list">
+              <li>Looks real, not scripted</li>
+              <li>Works better in ads</li>
+              <li>Builds instant trust</li>
+              <li>Cheaper than traditional production</li>
+            </ul>
+            <p>We provide creators who specialise in UGC formats that perform well.</p>
+          </div>
+
+          <!-- 7. Talent Management for Creators -->
+          <div class="service-detail-card">
+            <h3>Talent Management for Creators</h3>
+            <p>Creators often struggle with brand deals, pricing, negotiation, deadlines, and communication. We help
+              them stay organised and build a strong pipeline of paid collaborations.</p>
+            <p><strong>We support creators with:</strong></p>
+            <ul class="service-list">
+              <li>Brand outreach</li>
+              <li>Negotiation</li>
+              <li>Deal structuring</li>
+              <li>Deadlines & approvals</li>
+              <li>Long-term partnerships</li>
+            </ul>
+            <p style="margin-top: 10px;">( When creators grow, brands also get better results — it’s a win-win. )</p>
+          </div>
+        </div>
+
+        <div style="margin-top: 60px; text-align: center;">
+          <a href="index.html#contact" class="cta-button primary">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Avlixor. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
